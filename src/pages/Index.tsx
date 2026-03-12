@@ -1,12 +1,22 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import HeroSection from "@/components/HeroSection";
+import ObjectivesSection from "@/components/ObjectivesSection";
+import ScheduleSection from "@/components/ScheduleSection";
+import WorkshopsSection from "@/components/WorkshopsSection";
+import ProcesSection from "@/components/ProcesSection";
+import PartnersSection from "@/components/PartnersSection";
+import { Navbar, FooterSection } from "@/components/NavFooter";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <HeroSection />
+      <ObjectivesSection />
+      <ScheduleSection />
+      <WorkshopsSection />
+      <ProcesSection />
+      <PartnersSection />
+      <FooterSection />
     </div>
   );
 };
