@@ -1,42 +1,72 @@
-import { Scale, Theater } from "lucide-react";
+import procesImage from "@/assets/proces-robot.jpg";
+import { Scale, Info } from "lucide-react";
 
 const ProcesSection = () => {
   return (
-    <section id="proces" className="py-24 bg-muted/30 relative overflow-hidden">
+    <section id="proces" className="py-16 md:py-24 bg-muted/50">
       <div className="container mx-auto px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/30 rounded-full px-6 py-2 mb-8">
-            <Scale className="w-4 h-4 text-secondary" />
-            <span className="font-display text-xs tracking-wider text-secondary uppercase">15h15 – 16h45</span>
-          </div>
-
-          <h2 className="font-display text-3xl md:text-5xl font-bold mb-6">
-            <span className="text-foreground">Le</span>{" "}
-            <span className="text-secondary text-glow-magenta">PROCÈS</span>{" "}
-            <span className="text-foreground">du Robot</span>
+        <div className="max-w-5xl mx-auto">
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-4 text-foreground">
+            Le <span className="text-secondary">PROCÈS</span> du Robot
           </h2>
 
-          <p className="text-muted-foreground text-sm mb-4">
+          <p className="text-muted-foreground text-sm text-center mb-8">
             Spectacle organisé par le Centre Inria de l'Université de Lorraine et le Loria, animé par la compagnie Crache Texte
           </p>
 
-          <div className="bg-card border border-border rounded-2xl p-8 md:p-12 text-left mt-10">
-            <div className="flex items-center gap-3 mb-6">
-              <Theater className="w-6 h-6 text-accent" />
-              <h3 className="font-display text-lg font-semibold text-accent">Le scénario</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-8">
+            <img
+              src={procesImage}
+              alt="Le Procès du Robot — illustration"
+              className="w-full h-auto rounded-xl shadow-md"
+            />
+
+            <div>
+              <div className="flex items-center gap-2 mb-4">
+                <Scale className="w-5 h-5 text-secondary" />
+                <span className="font-display text-sm font-bold text-secondary">Le scénario</span>
+              </div>
+              <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                Dans un futur proche… L'agence La Cigogne est une entreprise de livraison qui dispose d'une flotte de 60 drones livreurs.
+                Un des drones s'est mis à dysfonctionner et a contaminé le reste de la flotte.
+                Plus de 200 personnes ont subi des préjudices financiers et moraux, notamment la divulgation d'informations personnelles.
+              </p>
+              <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                Aujourd'hui a lieu le procès mettant en cause le robot à l'origine de la contamination. Fiction ou scénario possible ?
+              </p>
+              <p className="text-foreground text-sm font-medium leading-relaxed">
+                Participez au procès du robot et débattez sur les enjeux de l'intelligence artificielle avec des experts,
+                accompagnés par une troupe de théâtre d'improvisation.
+              </p>
             </div>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              Dans un futur proche… L'agence La Cigogne est une entreprise de livraison qui dispose d'une flotte de 60 drones livreurs.
-              Un des drones s'est mis à dysfonctionner et a contaminé le reste de la flotte.
-              Plus de 200 personnes ont subi des préjudices financiers et moraux, notamment la divulgation d'informations personnelles.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              Aujourd'hui a lieu le procès mettant en cause le robot à l'origine de la contamination. Fiction ou scénario possible ?
-            </p>
-            <p className="text-foreground font-medium leading-relaxed">
-              Participez au procès du robot et débattez sur les enjeux de l'intelligence artificielle avec des experts,
-              accompagnés par une troupe de théâtre d'improvisation.
-            </p>
+          </div>
+
+          {/* Deux représentations */}
+          <div className="bg-card border border-border rounded-xl p-6 mt-6">
+            <div className="flex items-start gap-3 mb-4">
+              <Info className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
+              <h3 className="font-display text-base font-bold text-foreground">Deux représentations prévues</h3>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="bg-muted/50 rounded-lg p-4">
+                <p className="font-display text-sm font-bold text-primary mb-1">🎭 11h00 — Représentation tout public</p>
+                <p className="text-muted-foreground text-sm">Ouverte à tous — venez découvrir le spectacle en matinée !</p>
+              </div>
+              <div className="bg-muted/50 rounded-lg p-4">
+                <p className="font-display text-sm font-bold text-secondary mb-1">⚖️ 15h15 – 16h45 — Représentation scolaire</p>
+                <p className="text-muted-foreground text-sm">Réservée aux participantes de la RoboTech Girls Day à TPS.</p>
+              </div>
+            </div>
+            <div className="mt-4 text-center">
+              <a
+                href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-secondary hover:bg-secondary/90 text-secondary-foreground font-display font-bold text-sm px-6 py-3 rounded-lg transition-colors"
+              >
+                S'inscrire au Procès du Robot →
+              </a>
+            </div>
           </div>
         </div>
       </div>

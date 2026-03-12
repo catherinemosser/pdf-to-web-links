@@ -1,68 +1,98 @@
-import patternTech from "@/assets/pattern-tech.jpg";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
+
+const navItems = [
+  { label: "Objectifs", href: "#objectifs" },
+  { label: "Planning", href: "#planning" },
+  { label: "Ateliers", href: "#ateliers" },
+  { label: "Le Procès", href: "#proces" },
+  { label: "Partenaires", href: "#partenaires" },
+];
 
 const Navbar = () => {
+  const [open, setOpen] = useState(false);
+
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
-      <div className="container mx-auto px-6 py-4 flex items-center justify-between">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+      <div className="container mx-auto px-6 py-3 flex items-center justify-between">
         <span className="font-display text-lg font-bold">
           <span className="text-primary">ROBOTECH</span>{" "}
           <span className="text-secondary">GIRLS</span>
         </span>
         <div className="hidden md:flex items-center gap-6">
-          {[
-            { label: "Objectifs", href: "#objectifs" },
-            { label: "Planning", href: "#planning" },
-            { label: "Ateliers", href: "#ateliers" },
-            { label: "Le Procès", href: "#proces" },
-            { label: "Partenaires", href: "#partenaires" },
-          ].map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium"
-            >
+          {navItems.map((item) => (
+            <a key={item.href} href={item.href} className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">
               {item.label}
             </a>
           ))}
+          <a
+            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-primary text-primary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors"
+          >
+            S'inscrire
+          </a>
         </div>
+        <button className="md:hidden" onClick={() => setOpen(!open)}>
+          {open ? <X className="w-6 h-6 text-foreground" /> : <Menu className="w-6 h-6 text-foreground" />}
+        </button>
       </div>
+      {open && (
+        <div className="md:hidden border-t border-border bg-background px-6 py-4 space-y-3">
+          {navItems.map((item) => (
+            <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="block text-muted-foreground hover:text-primary text-sm font-medium">
+              {item.label}
+            </a>
+          ))}
+          <a
+            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block bg-primary text-primary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg text-center"
+          >
+            S'inscrire
+          </a>
+        </div>
+      )}
     </nav>
   );
 };
 
 const FooterSection = () => {
   return (
-    <footer className="relative py-16 overflow-hidden">
-      <div className="absolute inset-0 opacity-10">
-        <img src={patternTech} alt="" className="w-full h-full object-cover" />
-      </div>
-      <div className="relative z-10 container mx-auto px-6 text-center">
-        <h2 className="font-display text-2xl md:text-4xl font-bold mb-4">
-          <span className="text-primary text-glow-cyan">ROBOTECH</span>{" "}
-          <span className="text-secondary text-glow-magenta">GIRLS</span>{" "}
-          <span className="text-foreground">DAY</span>
+    <footer className="bg-foreground py-12">
+      <div className="container mx-auto px-6 text-center">
+        <h2 className="font-display text-xl md:text-2xl font-bold mb-3">
+          <span className="text-primary">ROBOTECH</span>{" "}
+          <span className="text-secondary">GIRLS</span>{" "}
+          <span className="text-background">DAY</span>
         </h2>
-        <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
+        <p className="text-background/70 text-sm mb-4 max-w-xl mx-auto">
           Co-organisé par la{" "}
-          <a href="https://www.alsace-eurometropole.cci.fr/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-            CCI Alsace Eurométropole
-          </a>{" "}
+          <a href="https://www.alsace-eurometropole.cci.fr/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">CCI Alsace Eurométropole</a>{" "}
           et{" "}
-          <a href="https://www.alsacedigitale.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-            Alsace Digitale
-          </a>{" "}
-          en partenariat avec le Rectorat de Strasbourg — Ministère de l'Éducation.
+          <a href="https://www.alsacedigitale.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Alsace Digitale</a>{" "}
+          en partenariat avec le Rectorat de Strasbourg.
         </p>
-        <p className="text-muted-foreground text-sm">
+        <p className="text-background/50 text-xs mb-6">
           Avec le soutien de{" "}
           <a href="https://numeum.fr/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">NUMEUM</a>{" "}
           et{" "}
           <a href="https://www.agoracalyce.com/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">AGORA CALYCÉ</a>.
-          {" "}Cette édition est en lien avec le projet{" "}
+          {" "}Projet{" "}
           <a href="https://www.interregeurope.eu/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">DEBUTING</a>.
         </p>
-        <div className="mt-8 pt-8 border-t border-border/50">
-          <p className="text-muted-foreground text-xs">© 2026 RoboTech Girls Day — Strasbourg. Tous droits réservés.</p>
+        <div className="pt-6 border-t border-background/10">
+          <a
+            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block bg-accent text-accent-foreground font-display font-bold text-sm px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors mb-4"
+          >
+            S'inscrire à l'événement →
+          </a>
+          <p className="text-background/40 text-xs">© 2026 RoboTech Girls Day — Strasbourg. Tous droits réservés.</p>
         </div>
       </div>
     </footer>

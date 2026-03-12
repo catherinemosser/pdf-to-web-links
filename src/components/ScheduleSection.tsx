@@ -15,28 +15,25 @@ const schedule = [
 
 const ScheduleSection = () => {
   return (
-    <section id="planning" className="py-24 bg-muted/30">
+    <section id="planning" className="py-16 md:py-24 bg-muted/50">
       <div className="container mx-auto px-6">
-        <h2 className="font-display text-3xl md:text-5xl font-bold text-center mb-16">
-          <span className="text-accent">Planning</span>{" "}
-          <span className="text-foreground">de la Journée</span>
+        <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-12 text-foreground">
+          Planning <span className="text-primary">de la Journée</span>
         </h2>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 max-w-6xl mx-auto items-center">
-          {/* Badge image */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-5xl mx-auto items-center">
           <div className="hidden lg:flex justify-center">
-            <img src={scheduleBadge} alt="RoboTech Girls Day badge" className="w-72 h-auto rounded-2xl animate-float" />
+            <img src={scheduleBadge} alt="RoboTech Girls Day badge" className="w-64 h-auto rounded-xl shadow-md" />
           </div>
 
-          {/* Schedule timeline */}
           <div className="lg:col-span-2 space-y-1">
             {schedule.map((item, i) => (
               <div
                 key={i}
-                className={`flex items-start gap-4 p-4 rounded-lg transition-all ${
+                className={`flex items-start gap-4 p-3 rounded-lg ${
                   item.highlight
                     ? "bg-primary/5 border border-primary/20"
-                    : "hover:bg-card/50"
+                    : "hover:bg-card"
                 }`}
               >
                 <div className="flex items-center gap-2 min-w-[140px]">
@@ -46,7 +43,7 @@ const ScheduleSection = () => {
                   </span>
                 </div>
                 <div>
-                  <span className="text-foreground font-medium">{item.label}</span>
+                  <span className="text-foreground font-medium text-sm">{item.label}</span>
                   {item.detail && (
                     <span className="text-muted-foreground text-sm ml-2">— {item.detail}</span>
                   )}
