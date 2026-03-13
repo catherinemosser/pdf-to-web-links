@@ -84,14 +84,6 @@ const FooterSection = () => {
           <a href="https://www.interregeurope.eu/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">DEBUTING</a>.
         </p>
         <div className="pt-6 border-t border-background/10">
-          <a
-            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-accent text-accent-foreground font-display font-bold text-sm px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors mb-4"
-          >
-            S'inscrire à l'événement →
-          </a>
           <p className="text-background/40 text-xs">© 2026 RoboTech Girls Day — Strasbourg. Tous droits réservés.</p>
         </div>
       </div>

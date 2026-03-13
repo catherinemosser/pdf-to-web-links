@@ -10,8 +10,11 @@ const ProcesSection = () => {
             Le <span className="text-secondary">PROCÈS</span> du Robot
           </h2>
 
-          <p className="text-muted-foreground text-sm text-center mb-8">
+          <p className="text-muted-foreground text-sm text-center mb-2">
             Spectacle organisé par le Centre Inria de l'Université de Lorraine et le Loria, animé par la compagnie Crache Texte
+          </p>
+          <p className="text-accent text-sm font-medium text-center mb-8">
+            Proposé dans le cadre de ENACT
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-8">
