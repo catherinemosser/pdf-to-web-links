@@ -15,10 +15,10 @@ const schedule = [
 
 const ScheduleSection = () => {
   return (
-    <section id="planning" className="py-16 md:py-24 bg-muted/50">
+    <section id="planning" className="py-16 md:py-24 bg-accent">
       <div className="container mx-auto px-6">
-        <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-12 text-foreground">
-          Planning <span className="text-primary">de la Journée</span>
+        <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-12 text-accent-foreground">
+          Planning de la Journée
         </h2>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-5xl mx-auto items-center">
@@ -32,20 +32,20 @@ const ScheduleSection = () => {
                 key={i}
                 className={`flex items-start gap-4 p-3 rounded-lg ${
                   item.highlight
-                    ? "bg-primary/5 border border-primary/20"
-                    : "hover:bg-card"
+                    ? "bg-accent-foreground/10 border border-accent-foreground/20"
+                    : "hover:bg-accent-foreground/5"
                 }`}
               >
                 <div className="flex items-center gap-2 min-w-[140px]">
-                  <Clock className={`w-4 h-4 flex-shrink-0 ${item.highlight ? "text-primary" : "text-muted-foreground"}`} />
-                  <span className={`font-display text-sm font-semibold ${item.highlight ? "text-primary" : "text-muted-foreground"}`}>
+                  <Clock className={`w-4 h-4 flex-shrink-0 ${item.highlight ? "text-accent-foreground" : "text-accent-foreground/60"}`} />
+                  <span className={`font-display text-sm font-semibold ${item.highlight ? "text-accent-foreground" : "text-accent-foreground/60"}`}>
                     {item.time}
                   </span>
                 </div>
                 <div>
-                  <span className="text-foreground font-medium text-sm">{item.label}</span>
+                  <span className="text-accent-foreground font-medium text-sm">{item.label}</span>
                   {item.detail && (
-                    <span className="text-muted-foreground text-sm ml-2">— {item.detail}</span>
+                    <span className="text-accent-foreground/60 text-sm ml-2">— {item.detail}</span>
                   )}
                 </div>
               </div>
