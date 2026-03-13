@@ -2,14 +2,16 @@ import { Bot, Plane, Blocks, Monitor, Printer, Brain, Palette, Shield, Server, P
 
 type Workshop = {
   location: string;
-  locationColor: string;
+  bgColor: string;
+  textColor: string;
   items: { title: string; description: string; icon: React.ElementType }[];
 };
 
 const workshops: Workshop[] = [
   {
     location: "TPS — Télécom Physique Strasbourg",
-    locationColor: "text-primary",
+    bgColor: "bg-primary",
+    textColor: "text-primary-foreground",
     items: [
       { title: "Robots conversationnels", description: "Plonge dans l'univers des robots conversationnels et découvre comment ils comprennent et répondent aux humains !", icon: Bot },
       { title: "Drones", description: "Prends les commandes et découvre le pilotage de drones !", icon: Plane },
@@ -19,7 +21,8 @@ const workshops: Workshop[] = [
   },
   {
     location: "Parc d'Innovation — Fabeon & Alsace Digitale",
-    locationColor: "text-secondary",
+    bgColor: "bg-secondary",
+    textColor: "text-secondary-foreground",
     items: [
       { title: "Impression 3D", description: "Découvrez comment donner forme à vos idées grâce aux outils numériques.", icon: Printer },
       { title: "Robot Thymio et IA", description: "Explorez l'intelligence artificielle avec les robots Thymio.", icon: Brain },
@@ -28,7 +31,8 @@ const workshops: Workshop[] = [
   },
   {
     location: "Parc d'Innovation — Axians",
-    locationColor: "text-accent",
+    bgColor: "bg-accent",
+    textColor: "text-accent-foreground",
     items: [
       { title: "Cybersécurité : Déjouer les intrusions", description: "Explore les failles des réseaux informatiques et apprends à défendre les données sensibles.", icon: Shield },
       { title: "L'univers Run de l'IT", description: "Découvre les coulisses des métiers du Run : gestion des incidents, maintenance, interventions en temps réel.", icon: Server },
@@ -36,7 +40,8 @@ const workshops: Workshop[] = [
   },
   {
     location: "ISU — International Space University",
-    locationColor: "text-primary",
+    bgColor: "bg-primary",
+    textColor: "text-primary-foreground",
     items: [
       { title: "Dessin scientifique", description: "Crayon à la main, abordez l'attention visuelle, les représentations en 2D/3D, et le mouvement.", icon: Pencil },
       { title: "Au bout de la fibre", description: "Explication de la réalisation d'une soudure fibre et du métier de technicien télécom.", icon: Wifi },
@@ -46,7 +51,8 @@ const workshops: Workshop[] = [
   },
   {
     location: "ISU — Groupe E'nergys, ATMOS & Versusmind",
-    locationColor: "text-secondary",
+    bgColor: "bg-secondary",
+    textColor: "text-secondary-foreground",
     items: [
       { title: "Conception Web", description: "Chaque groupe donnera vie à sa propre page web, du design jusqu'à la programmation.", icon: Globe },
       { title: "ATMOS — Atelier en anglais", description: "Discover space logistics and the PHOENIX 2 capsule with inflatable heat shield.", icon: Rocket },
@@ -64,22 +70,22 @@ const WorkshopsSection = () => {
           Les <span className="text-secondary">Ateliers</span>
         </h2>
 
-        <div className="space-y-12 max-w-5xl mx-auto">
+        <div className="space-y-8 max-w-5xl mx-auto">
           {workshops.map((ws, wi) => (
-            <div key={wi}>
-              <h3 className={`font-display text-base md:text-lg font-bold mb-4 ${ws.locationColor}`}>
+            <div key={wi} className={`${ws.bgColor} rounded-2xl p-6 md:p-8`}>
+              <h3 className={`font-display text-base md:text-lg font-bold mb-5 ${ws.textColor}`}>
                 📍 {ws.location}
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {ws.items.map((item, ii) => (
-                  <div key={ii} className="bg-card border border-border rounded-xl p-5 hover:shadow-md transition-shadow">
+                  <div key={ii} className={`bg-background/10 backdrop-blur-sm border border-background/20 rounded-xl p-5`}>
                     <div className="flex items-start gap-3">
-                      <div className="w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                        <item.icon className="w-5 h-5 text-primary" />
+                      <div className={`w-9 h-9 rounded-lg bg-background/20 flex items-center justify-center flex-shrink-0`}>
+                        <item.icon className={`w-5 h-5 ${ws.textColor}`} />
                       </div>
                       <div>
-                        <h4 className="font-display text-sm font-semibold text-foreground mb-1">{item.title}</h4>
-                        <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+                        <h4 className={`font-display text-sm font-semibold ${ws.textColor} mb-1`}>{item.title}</h4>
+                        <p className={`${ws.textColor}/80 text-sm leading-relaxed opacity-80`}>{item.description}</p>
                       </div>
                     </div>
                   </div>
