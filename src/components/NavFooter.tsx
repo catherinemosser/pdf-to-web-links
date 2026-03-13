@@ -7,6 +7,7 @@ const navItems = [
   { label: "Ateliers", href: "#ateliers" },
   { label: "Le Procès", href: "#proces" },
   { label: "Partenaires", href: "#partenaires" },
+  { label: "Contact", href: "#contact" },
 ];
 
 const Navbar = () => {
