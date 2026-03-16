@@ -1,5 +1,7 @@
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logoNumeum from "@/assets/logo-numeum.png";
+import logoAgoraCalyce from "@/assets/logo-agora-calyce.png";
 
 const navItems = [
   { label: "Objectifs", href: "#objectifs" },
@@ -84,6 +86,14 @@ const FooterSection = () => {
           {" "}Projet{" "}
           <a href="https://www.interregeurope.eu/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">DEBUTING</a>.
         </p>
+        <div className="flex items-center justify-center gap-8 mb-6">
+          <a href="https://numeum.fr/" target="_blank" rel="noopener noreferrer">
+            <img src={logoNumeum} alt="Logo Numeum" className="h-16 object-contain" />
+          </a>
+          <a href="https://www.agoracalyce.com/" target="_blank" rel="noopener noreferrer">
+            <img src={logoAgoraCalyce} alt="Logo Agora Calycé" className="h-16 object-contain" />
+          </a>
+        </div>
         <div className="pt-6 border-t border-background/10">
           <p className="text-background/40 text-xs">© 2026 RoboTech Girls Day — Strasbourg. Tous droits réservés.</p>
         </div>
