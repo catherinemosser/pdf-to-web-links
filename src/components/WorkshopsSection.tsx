@@ -47,13 +47,6 @@ const workshops: Workshop[] = [
       { title: "Au bout de la fibre", description: "Explication de la réalisation d'une soudure fibre et du métier de technicien télécom.", icon: Wifi },
       { title: "Micropesanteur", description: "Découvrez les mystères de la micro-gravité à travers des expériences ludiques !", icon: Rocket },
       { title: "Réalité Virtuelle", description: "En relevant le défi proposé en VR, découvre les compétences utiles dans les métiers du numérique.", icon: Headset },
-    ],
-  },
-  {
-    location: "ISU — Groupe E'nergys, ATMOS & Versusmind",
-    bgColor: "bg-secondary",
-    textColor: "text-secondary-foreground",
-    items: [
       { title: "Conception Web", description: "Chaque groupe donnera vie à sa propre page web, du design jusqu'à la programmation.", icon: Globe },
       { title: "ATMOS — Atelier en anglais", description: "Discover space logistics and the PHOENIX 2 capsule with inflatable heat shield.", icon: Rocket },
       { title: "Jeu : Métiers du numérique", description: "Vis les compétences des métiers du numérique à travers un jeu interactif.", icon: Gamepad2 },
@@ -61,6 +54,7 @@ const workshops: Workshop[] = [
     ],
   },
 ];
+
 
 const WorkshopsSection = () => {
   return (
