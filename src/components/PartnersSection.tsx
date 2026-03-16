@@ -57,7 +57,7 @@ const partners: Partner[] = [
   },
   {
     name: "Graines2Tech",
-    url: "https://www.graines2tech.fr/",
+    url: "https://www.graines2tech.com",
     description:
       "Propose des ateliers ludiques pour initier enfants et adultes aux outils numériques : programmation, robotique et modélisation 3D.",
   },
