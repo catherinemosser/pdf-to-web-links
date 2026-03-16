@@ -1,5 +1,7 @@
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logoNumeum from "@/assets/logo-numeum.png";
+import logoAgoraCalyce from "@/assets/logo-agora-calyce.png";
 
 const navItems = [
   { label: "Objectifs", href: "#objectifs" },
