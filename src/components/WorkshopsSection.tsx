@@ -47,19 +47,19 @@ const workshops: Workshop[] = [
       { title: "Au bout de la fibre", description: "Explication de la réalisation d'une soudure fibre et du métier de technicien télécom.", icon: Wifi },
       { title: "Micropesanteur", description: "Découvrez les mystères de la micro-gravité à travers des expériences ludiques !", icon: Rocket },
       { title: "Réalité Virtuelle", description: "En relevant le défi proposé en VR, découvre les compétences utiles dans les métiers du numérique.", icon: Headset },
-    ],
-  },
-  {
-    location: "ISU — Groupe E'nergys, ATMOS & Versusmind",
-    bgColor: "bg-secondary",
-    textColor: "text-secondary-foreground",
-    items: [
       { title: "Conception Web", description: "Chaque groupe donnera vie à sa propre page web, du design jusqu'à la programmation.", icon: Globe },
       { title: "ATMOS — Atelier en anglais", description: "Discover space logistics and the PHOENIX 2 capsule with inflatable heat shield.", icon: Rocket },
       { title: "Jeu : Métiers du numérique", description: "Vis les compétences des métiers du numérique à travers un jeu interactif.", icon: Gamepad2 },
       { title: "ChatGPT pour réviser", description: "Apprends à poser des questions précises à ChatGPT pour réviser tes cours.", icon: Cpu },
     ],
   },
+];
+
+const addresses = [
+  { name: "Télécom Physique Strasbourg", address: "300 Bd Sébastien Brant, 67400 Illkirch-Graffenstaden" },
+  { name: "Fabeon & Alsace Digitale", address: "Parc d'Innovation, 67400 Illkirch-Graffenstaden" },
+  { name: "Axians", address: "Parc d'Innovation, 67400 Illkirch-Graffenstaden" },
+  { name: "ISU — International Space University", address: "1 Rue Jean-Dominique Cassini, 67400 Illkirch-Graffenstaden" },
 ];
 
 const WorkshopsSection = () => {
