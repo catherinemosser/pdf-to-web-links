@@ -1,4 +1,4 @@
-import { Bot, Plane, Blocks, Monitor, Printer, Brain, Palette, Shield, Server, Pencil, Wifi, Rocket, Headset, Gamepad2, Cpu, Globe } from "lucide-react";
+import { Bot, Plane, Blocks, Monitor, Printer, Brain, Palette, Shield, Server, Pencil, Wifi, Rocket, Headset, Gamepad2, Cpu, Globe, Scissors } from "lucide-react";
 
 type Workshop = {
   location: string;
@@ -17,6 +17,7 @@ const workshops: Workshop[] = [
       { title: "Drones", description: "Prends les commandes et découvre le pilotage de drones !", icon: Plane },
       { title: "Legos Segway", description: "Construire et programmer un robot capable de tenir en équilibre sur deux roues.", icon: Blocks },
       { title: "Jumeau Numérique (Huron)", description: "Station jumeau numérique d'une machine outil. Tenter le Crash-Test : objectif → planter preciPROTECT !", icon: Monitor },
+      { title: "Découpe laser", description: "Découvre la découpe laser et crée ton propre design en quelques étapes ! Un atelier fun et créatif pour s'initier aux technologies de fabrication numérique.", icon: Scissors },
     ],
   },
   {
