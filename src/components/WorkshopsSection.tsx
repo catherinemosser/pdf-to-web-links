@@ -1,4 +1,4 @@
-import { Bot, Plane, Blocks, Monitor, Printer, Brain, Palette, Shield, Server, Pencil, Wifi, Rocket, Headset, Gamepad2, Cpu, Globe } from "lucide-react";
+import { Bot, Plane, Blocks, Monitor, Printer, Brain, Palette, Shield, Server, Pencil, Wifi, Rocket, Headset, Gamepad2, Cpu, Globe, Scissors } from "lucide-react";
 
 type Workshop = {
   location: string;
