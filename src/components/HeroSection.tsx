@@ -27,20 +27,20 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
           className="w-full h-auto max-h-full object-contain rounded-xl shadow-2xl"
         />
 
-        <div className="flex h-full flex-col justify-center rounded-2xl bg-secondary p-8 md:p-10 shadow-2xl">
-          <span className="mb-4 inline-block w-fit rounded-full bg-white px-4 py-1 font-display text-xs md:text-sm font-extrabold uppercase tracking-widest text-secondary">
+        <div className="flex h-full flex-col justify-center rounded-2xl bg-heroCyan p-8 md:p-10 shadow-2xl">
+          <span className="mb-4 inline-block w-fit rounded-full bg-white px-4 py-1 font-display text-xs md:text-sm font-extrabold uppercase tracking-widest text-heroBlue">
             Édition 2027
           </span>
-          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-white/90 mb-3">
+          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-heroBlue/80 mb-3">
             Ateliers · Découvertes · Rencontres
           </p>
-          <p className="font-display text-lg md:text-2xl font-extrabold text-white mb-4">
+          <p className="font-display text-lg md:text-2xl font-extrabold text-heroBlue mb-4">
             Strasbourg — 23 mars 2027
           </p>
-          <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-white mb-5">
+          <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-heroBlue mb-5">
             Une journée pour oser la tech
           </h1>
-          <p className="text-white/85 text-base md:text-lg leading-relaxed mb-8">
+          <p className="text-heroBlue/85 text-base md:text-lg leading-relaxed mb-8">
             Le temps d'une journée, collégiennes et lycéennes découvrent les métiers du
             numérique : programmation, robotique, réalité virtuelle, intelligence
             artificielle, et le procès du robot, une représentation théâtrale pour
@@ -51,7 +51,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
             {highlights.map((item) => (
               <li
                 key={item}
-                className="border border-white/40 text-white text-sm font-medium px-4 py-1.5 rounded-full"
+                className="border border-heroBlue/30 text-heroBlue text-sm font-medium px-4 py-1.5 rounded-full"
               >
                 {item}
               </li>
@@ -63,13 +63,13 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
               href={REGISTER_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-secondary font-display font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-white/90 transition-colors"
+              className="bg-white text-heroBlue font-display font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-white/90 transition-colors"
             >
               S'inscrire
             </a>
             <a
               href="#objectifs"
-              className="text-white font-semibold text-sm hover:underline underline-offset-4"
+              className="text-heroBlue font-semibold text-sm hover:underline underline-offset-4"
             >
               Découvrir le programme
             </a>
