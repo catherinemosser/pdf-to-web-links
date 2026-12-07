@@ -1,4 +1,5 @@
 import heroPoster from "@/assets/affiche-23-mars-2027.jpg.asset.json";
+import logoAsset from "@/assets/logo-robotech-girls.png.asset.json";
 import pdfCover from "@/assets/pdf-cover.jpg";
 
 const REGISTER_URL = "https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ";
@@ -19,7 +20,17 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
   }
 
   return (
-    <section className="bg-heroBlue pt-16">
+    <section className="bg-heroBlue">
+      <div className="bg-white pt-16">
+        <div className="container mx-auto px-6 py-5 flex justify-center">
+          <img
+            src={logoAsset.url}
+            alt="RoboTech Girls"
+            className="h-12 md:h-16 w-auto"
+          />
+        </div>
+      </div>
+
       <div className="container mx-auto px-6 py-10 md:py-16 grid md:grid-cols-2 gap-8 md:gap-12 md:items-stretch">
         <img
           src={heroPoster.url}
