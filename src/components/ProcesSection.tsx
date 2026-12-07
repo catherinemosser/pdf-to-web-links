@@ -1,5 +1,5 @@
 import procesAsset from "@/assets/don-go-to-the-police.jpg.asset.json";
-import { Scale, Info } from "lucide-react";
+import { Scale } from "lucide-react";
 
 const ProcesSection = () => {
   return (
@@ -44,33 +44,6 @@ const ProcesSection = () => {
             </div>
           </div>
 
-          {/* Deux représentations */}
-          <div className="bg-secondary-foreground/10 backdrop-blur-sm border border-secondary-foreground/20 rounded-xl p-6 mt-6">
-            <div className="flex items-start gap-3 mb-4">
-              <Info className="w-5 h-5 text-secondary-foreground mt-0.5 flex-shrink-0" />
-              <h3 className="font-display text-base font-bold text-secondary-foreground">Deux représentations prévues</h3>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="bg-secondary-foreground/10 rounded-lg p-4">
-                <p className="font-display text-sm font-bold text-secondary-foreground mb-1">🎭 11h00 — Représentation tout public</p>
-                <p className="text-secondary-foreground/80 text-sm">Ouverte à tous — venez découvrir le spectacle en matinée !</p>
-              </div>
-              <div className="bg-secondary-foreground/10 rounded-lg p-4">
-                <p className="font-display text-sm font-bold text-secondary-foreground mb-1">⚖️ 15h15 – 16h45 — Représentation scolaire</p>
-                <p className="text-secondary-foreground/80 text-sm">Réservée aux participantes de la RoboTech Girls Day à TPS.</p>
-              </div>
-            </div>
-            <div className="mt-4 text-center">
-              <a
-                href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block bg-secondary-foreground text-secondary font-display font-bold text-sm px-6 py-3 rounded-lg transition-colors hover:opacity-90"
-              >
-                S'inscrire au Procès du Robot →
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </section>
