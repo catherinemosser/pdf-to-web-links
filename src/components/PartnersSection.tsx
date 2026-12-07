@@ -20,12 +20,6 @@ const partners: Partner[] = [
       "Association strasbourgeoise qui fédère et anime l'écosystème numérique local en soutenant l'entrepreneuriat, l'innovation et les nouvelles technologies à travers des événements.",
   },
   {
-    name: "International Space University (ISU)",
-    url: "https://www.isunet.edu/",
-    description:
-      "Fondée en 1987, l'ISU est une institution à but non lucratif dédiée à l'éducation et à la recherche dans le domaine spatial.",
-  },
-  {
     name: "CCI Alsace Eurométropole",
     url: "https://www.alsace-eurometropole.cci.fr/",
     description:
