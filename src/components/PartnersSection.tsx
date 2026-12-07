@@ -26,12 +26,6 @@ const partners: Partner[] = [
       "Établissement public dirigé par des chefs d'entreprises privés, représentant et accompagnant les entreprises de l'industrie, du commerce et des services en Alsace.",
   },
   {
-    name: "Fabeon HubAcademy",
-    url: "https://www.fabeon.fr/",
-    description:
-      "Écosystème dédié à l'accompagnement de la transformation numérique et environnementale de l'impression 2D et 3D.",
-  },
-  {
     name: "Axians",
     url: "https://www.axians.fr/",
     description:
