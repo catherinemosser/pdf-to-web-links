@@ -48,7 +48,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
           <p className="font-display text-lg md:text-2xl font-extrabold text-heroBlue mb-4">
             Strasbourg — 23 mars 2027
           </p>
-          <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-heroBlue mb-5">
+          <h1 className="font-display text-2xl md:text-4xl font-extrabold leading-tight text-heroBlue mb-5">
             Une journée immersive pour oser la tech
           </h1>
           <p className="text-heroBlue/85 text-base md:text-lg leading-relaxed mb-8">
