@@ -56,8 +56,6 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
           <div className="flex flex-wrap items-center gap-5">
             <a
               href={REGISTER_URL}
-              target="_blank"
-              rel="noopener noreferrer"
               className="bg-white text-heroBlue font-display font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-white/90 transition-colors"
             >
               S'inscrire
