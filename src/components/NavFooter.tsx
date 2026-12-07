@@ -34,7 +34,7 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <a
-            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+            href="mailto:contact@alsacedigitale.org?subject=Inscription%20RoboTech%20Girls%20Day%202027&body=Bonjour%2C%0A%0AJe%20souhaite%20m'inscrire%20au%20RoboTech%20Girls%20Day%202027.%0A%0AMerci."
             target="_blank"
             rel="noopener noreferrer"
             className="bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors"
@@ -57,7 +57,7 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <a
-            href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
+            href="mailto:contact@alsacedigitale.org?subject=Inscription%20RoboTech%20Girls%20Day%202027&body=Bonjour%2C%0A%0AJe%20souhaite%20m'inscrire%20au%20RoboTech%20Girls%20Day%202027.%0A%0AMerci."
             target="_blank"
             rel="noopener noreferrer"
             className="block bg-secondary text-secondary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg text-center"

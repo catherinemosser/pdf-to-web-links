@@ -2,7 +2,7 @@ import heroPoster from "@/assets/affiche-23-mars-2027.jpg.asset.json";
 import logoAsset from "@/assets/logo-robotech-girls.png.asset.json";
 import pdfCover from "@/assets/pdf-cover.jpg";
 
-const REGISTER_URL = "https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ";
+const REGISTER_URL = "mailto:contact@alsacedigitale.org?subject=Inscription%20RoboTech%20Girls%20Day%202027&body=Bonjour%2C%0A%0AJe%20souhaite%20m'inscrire%20au%20RoboTech%20Girls%20Day%202027.%0A%0AMerci.";
 
 const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) => {
   if (variant === "cover") {
