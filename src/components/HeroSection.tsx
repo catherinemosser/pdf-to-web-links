@@ -27,8 +27,11 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
           className="w-full max-w-lg mx-auto h-auto rounded-xl shadow-2xl"
         />
 
-        <div className="max-w-xl">
-          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-heroCyan mb-3">
+        <div className="max-w-xl rounded-2xl bg-gradient-to-br from-[#7b2ff7] to-[#e84393] p-8 md:p-10 shadow-2xl">
+          <span className="inline-block mb-4 rounded-full bg-white px-4 py-1 font-display text-xs md:text-sm font-extrabold uppercase tracking-widest text-[#7b2ff7]">
+            Édition 2027
+          </span>
+          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-white/90 mb-3">
             Ateliers · Découvertes · Rencontres
           </p>
           <p className="font-display text-lg md:text-2xl font-extrabold text-heroBlue-foreground mb-4">
@@ -66,7 +69,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
             </a>
             <a
               href="#objectifs"
-              className="text-heroCyan font-semibold text-sm hover:underline underline-offset-4"
+              className="text-white font-semibold text-sm hover:underline underline-offset-4"
             >
               Découvrir le programme
             </a>
