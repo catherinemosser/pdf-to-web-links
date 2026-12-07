@@ -8,7 +8,7 @@ const navItems = [
   { label: "Objectifs", href: "#objectifs" },
   { label: "Planning", href: "#planning" },
   { label: "Ateliers", href: "#ateliers" },
-  { label: "Le Procès", href: "#proces" },
+  { label: "Projection", href: "#proces" },
   { label: "Partenaires", href: "#partenaires" },
   { label: "Contact", href: "#contact" },
 ];
