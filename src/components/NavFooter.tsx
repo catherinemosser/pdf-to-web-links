@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import logoNumeum from "@/assets/logo-numeum.png";
 import logoAgoraCalyce from "@/assets/logo-agora-calyce.png";
+import RegistrationInfoButton from "@/components/RegistrationInfoButton";
 
 const navItems = [
   { label: "Objectifs", href: "#objectifs" },
@@ -33,12 +34,7 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
           <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
-          <a
-            href="mailto:contact@alsacedigitale.org?subject=Inscription%20RoboTech%20Girls%20Day%202027&body=Bonjour%2C%0A%0AJe%20souhaite%20m'inscrire%20au%20RoboTech%20Girls%20Day%202027.%0A%0AMerci."
-            className="bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors"
-          >
-            S'inscrire
-          </a>
+          <RegistrationInfoButton className="h-auto bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90" />
         </div>
         <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
           {open ? <X className="w-6 h-6 text-background" /> : <Menu className="w-6 h-6 text-background" />}
@@ -54,12 +50,7 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
           <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
-          <a
-            href="mailto:contact@alsacedigitale.org?subject=Inscription%20RoboTech%20Girls%20Day%202027&body=Bonjour%2C%0A%0AJe%20souhaite%20m'inscrire%20au%20RoboTech%20Girls%20Day%202027.%0A%0AMerci."
-            className="block bg-secondary text-secondary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg text-center"
-          >
-            S'inscrire
-          </a>
+          <RegistrationInfoButton className="h-auto w-full bg-secondary text-secondary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg hover:bg-secondary/90" />
         </div>
       )}
     </nav>
