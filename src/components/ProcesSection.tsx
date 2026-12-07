@@ -29,17 +29,14 @@ const ProcesSection = () => {
                 <Scale className="w-5 h-5 text-secondary-foreground" />
                 <span className="font-display text-sm font-bold text-secondary-foreground">Le scénario</span>
               </div>
-              <p className="text-secondary-foreground/80 text-sm leading-relaxed mb-4">
-                Dans un futur proche… L'agence La Cigogne est une entreprise de livraison qui dispose d'une flotte de 60 drones livreurs.
-                Un des drones s'est mis à dysfonctionner et a contaminé le reste de la flotte.
-                Plus de 200 personnes ont subi des préjudices financiers et moraux, notamment la divulgation d'informations personnelles.
+              <p className="text-secondary-foreground text-sm font-medium leading-relaxed mb-4">
+                Une plongée saisissante dans l'univers de la cybercriminalité !
               </p>
-              <p className="text-secondary-foreground/80 text-sm leading-relaxed mb-4">
-                Aujourd'hui a lieu le procès mettant en cause le robot à l'origine de la contamination. Fiction ou scénario possible ?
-              </p>
-              <p className="text-secondary-foreground text-sm font-medium leading-relaxed">
-                Participez au procès du robot et débattez sur les enjeux de l'intelligence artificielle avec des experts,
-                accompagnés par une troupe de théâtre d'improvisation.
+              <p className="text-secondary-foreground/80 text-sm leading-relaxed">
+                Et si la première réaction face à une cyberattaque n'était pas toujours celle que l'on croit ?
+                Produite par Orange et réalisée par Ludoc, Don't Go to the Police nous plonge au cœur des
+                rouages de la cybercriminalité, entre manipulation, ingénierie sociale, escroqueries en ligne
+                et parcours de victimes.
               </p>
             </div>
           </div>
