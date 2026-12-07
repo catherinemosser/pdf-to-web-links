@@ -51,6 +51,18 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        heroBlue: {
+          DEFAULT: "hsl(var(--hero-blue))",
+          foreground: "hsl(var(--background))",
+        },
+        heroCyan: {
+          DEFAULT: "hsl(var(--hero-cyan))",
+          foreground: "hsl(var(--hero-blue))",
+        },
+        heroPink: {
+          DEFAULT: "hsl(var(--hero-pink))",
+          foreground: "hsl(var(--hero-blue))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

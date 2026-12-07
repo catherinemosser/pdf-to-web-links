@@ -13,7 +13,7 @@ const Edition2026 = () => {
     <div className="min-h-screen bg-background">
       <Navbar archive />
       <div className="pt-16 bg-accent text-accent-foreground text-center py-3 text-sm font-medium">Archive — Programme de l'édition 2026</div>
-      <HeroSection />
+      <HeroSection variant="cover" />
       <ObjectivesSection />
       <ScheduleSection />
       <WorkshopsSection />

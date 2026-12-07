@@ -36,6 +36,10 @@
 
     --radius: 0.75rem;
 
+    --hero-blue: 205 98% 36%;
+    --hero-cyan: 181 73% 60%;
+    --hero-pink: 355 96% 75%;
+
     --font-display: 'Montserrat', sans-serif;
     --font-body: 'Open Sans', sans-serif;
   }
