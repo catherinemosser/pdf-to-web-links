@@ -1,4 +1,4 @@
-import procesImage from "@/assets/proces-robot.jpg";
+import procesAsset from "@/assets/don-go-to-the-police.jpg.asset.json";
 import { Scale, Info } from "lucide-react";
 
 const ProcesSection = () => {
@@ -19,8 +19,8 @@ const ProcesSection = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-8">
             <img
-              src={procesImage}
-              alt="Le Procès du Robot — illustration"
+              src={procesAsset.url}
+              alt="Don'Go to the Police — visuel"
               className="w-full h-auto rounded-xl shadow-md"
             />
 
