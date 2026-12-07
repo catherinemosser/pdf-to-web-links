@@ -1,4 +1,4 @@
-import heroPoster from "@/assets/hero-poster-2027.jpg.asset.json";
+import heroPoster from "@/assets/affiche-23-mars-2027.jpg.asset.json";
 import pdfCover from "@/assets/pdf-cover.jpg";
 
 const REGISTER_URL = "https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ";
