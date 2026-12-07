@@ -6,6 +6,7 @@ import logoAgoraCalyce from "@/assets/logo-agora-calyce.png";
 import logoCci from "@/assets/logo-cci-alsace-eurometropole.png.asset.json";
 import logoAcademie from "@/assets/logo-academie-strasbourg.webp.asset.json";
 import logoTps from "@/assets/logo-telecom-physique-strasbourg.png.asset.json";
+import logoAlsaceDigitale from "@/assets/logo-alsace-digitale.png.asset.json";
 import RegistrationInfoButton from "@/components/RegistrationInfoButton";
 
 const navItems = [
@@ -116,6 +117,14 @@ const FooterSection = ({ year = 2027 }: { year?: number }) => {
             className="h-20 bg-background rounded-xl px-5 flex items-center justify-center"
           >
             <img src={logoTps.url} alt="Logo Télécom Physique Strasbourg" className="max-h-14 w-auto object-contain" />
+          </a>
+          <a
+            href="https://www.alsacedigitale.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="h-20 px-5 flex items-center justify-center"
+          >
+            <img src={logoAlsaceDigitale.url} alt="Logo Alsace Digitale" className="max-h-12 w-auto object-contain" />
           </a>
         </div>
         <div className="pt-6 border-t border-background/10">
