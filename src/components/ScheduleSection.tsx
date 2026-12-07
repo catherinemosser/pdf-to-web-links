@@ -9,7 +9,7 @@ const schedule = [
   { time: "12h30 – 12h45", label: "Photo de groupe", detail: "Devant TPS" },
   { time: "12h45 – 13h30", label: "Repas à TPS" },
   { time: "13h50 – 14h50", label: "Atelier n°3", highlight: true },
-  { time: "15h15 – 16h45", label: "Le Procès du Robot", detail: "TPS", highlight: true },
+  { time: "15h15 – 16h45", label: "Projection \"Don't go to the Police\"", detail: "TPS", highlight: true },
   { time: "16h45", label: "Retours d'expériences" },
 ];
 
