@@ -1,4 +1,4 @@
-import heroPoster from "@/assets/hero-poster.jpg.asset.json";
+import heroPoster from "@/assets/hero-poster-2027.jpg.asset.json";
 import pdfCover from "@/assets/pdf-cover.jpg";
 
 const REGISTER_URL = "https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ";
@@ -28,8 +28,11 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
         />
 
         <div className="max-w-xl">
-          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-heroCyan mb-4">
+          <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-heroCyan mb-3">
             Ateliers · Découvertes · Rencontres
+          </p>
+          <p className="font-display text-lg md:text-2xl font-extrabold text-heroBlue-foreground mb-4">
+            Strasbourg — 23 mars 2027
           </p>
           <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-heroBlue-foreground mb-5">
             Une journée pour oser la tech
