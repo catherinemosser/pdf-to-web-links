@@ -4,7 +4,6 @@ const addresses = [
   { name: "Télécom Physique Strasbourg", address: "300 Bd Sébastien Brant, 67400 Illkirch-Graffenstaden" },
   { name: "Fabeon & Alsace Digitale", address: "Parc d'Innovation, 67400 Illkirch-Graffenstaden" },
   { name: "Axians", address: "Parc d'Innovation, 67400 Illkirch-Graffenstaden" },
-  { name: "ISU — International Space University", address: "1 Rue Jean-Dominique Cassini, 67400 Illkirch-Graffenstaden" },
 ];
 
 const AddressesSection = () => {
