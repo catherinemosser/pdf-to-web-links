@@ -49,7 +49,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
             Strasbourg — 23 mars 2027
           </p>
           <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-heroBlue mb-5">
-            Une journée pour oser la tech
+            Une journée immersive pour oser la tech
           </h1>
           <p className="text-heroBlue/85 text-base md:text-lg leading-relaxed mb-8">
             Le temps d'une journée, collégiennes et lycéennes découvrent les métiers du
