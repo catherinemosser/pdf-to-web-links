@@ -4,7 +4,7 @@ import pdfCover from "@/assets/pdf-cover.jpg";
 
 const REGISTER_URL = "https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ";
 
-const highlights = ["Ateliers gratuits", "Collèges & lycées", "Strasbourg"];
+const highlights = ["teliers gratuits", "Collèges & lycées", "Strasbourg"];
 
 const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) => {
   if (variant === "cover") {
@@ -52,10 +52,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
             Une journée immersive pour oser la tech
           </h1>
           <p className="text-heroBlue/85 text-base md:text-lg leading-relaxed mb-8">
-            Le temps d'une journée, collégiennes et lycéennes découvrent les métiers du
-            numérique : programmation, robotique, réalité virtuelle, intelligence
-            artificielle, et le procès du robot, une représentation théâtrale pour
-            débattre de la place des femmes dans la tech.
+            Le temps d'une journée, des collégiennes de 3ème et des lycéennes de seconde découvrent les métiers du numérique : programmation, robotique, réalité virtuelle, intelligence artificielle, et enfin la cybersécurité au travers de la projection de "Don't go to the police", une production d'Orange.
           </p>
 
           <ul className="flex flex-wrap gap-3 mb-9">
