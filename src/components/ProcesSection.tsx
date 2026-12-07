@@ -7,14 +7,14 @@ const ProcesSection = () => {
       <div className="container mx-auto px-6">
         <div className="max-w-5xl mx-auto">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-4 text-secondary-foreground">
-            Le PROCÈS du Robot
+            Don'Go to the Police
           </h2>
 
           <p className="text-secondary-foreground/80 text-sm text-center mb-2">
-            Spectacle organisé par le Centre Inria de l'Université de Lorraine et le Loria, animé par la compagnie Crache Texte
+            Projection organisée par Orange
           </p>
           <p className="text-secondary-foreground text-sm font-medium text-center mb-8">
-            Proposé dans le cadre de ENACT
+            Proposé dans le cadre de dans le cadre du Pôle d'Excellence Cyber de Strasbourg
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-8">
