@@ -17,50 +17,50 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-foreground/95 backdrop-blur-sm border-b border-white/10 shadow-lg">
       <div className="container mx-auto px-6 py-3 flex items-center justify-between">
         <span className="font-display text-lg font-bold">
-          <span className="text-primary">ROBOTECH</span>{" "}
-          <span className="text-secondary">GIRLS</span>{" "}
-          <span className="text-foreground">{archive ? "2026" : "2027"}</span>
+          <span className="text-heroCyan">ROBOTECH</span>{" "}
+          <span className="text-heroPink">GIRLS</span>{" "}
+          <span className="text-background">{archive ? "2026" : "2027"}</span>
         </span>
         <div className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">
+            <a key={item.href} href={item.href} className="text-background/85 hover:text-heroCyan transition-colors text-sm font-medium">
               {item.label}
             </a>
           ))}
-          <Link to={archive ? "/" : "/edition-2026"} className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">
+          <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <a
             href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-primary text-primary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors"
+            className="bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90 transition-colors"
           >
             S'inscrire
           </a>
         </div>
-        <button className="md:hidden" onClick={() => setOpen(!open)}>
-          {open ? <X className="w-6 h-6 text-foreground" /> : <Menu className="w-6 h-6 text-foreground" />}
+        <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
+          {open ? <X className="w-6 h-6 text-background" /> : <Menu className="w-6 h-6 text-background" />}
         </button>
       </div>
       {open && (
-        <div className="md:hidden border-t border-border bg-background px-6 py-4 space-y-3">
+        <div className="md:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="block text-muted-foreground hover:text-primary text-sm font-medium">
+            <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
               {item.label}
             </a>
           ))}
-          <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-muted-foreground hover:text-primary transition-colors text-sm font-medium">
+          <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <a
             href="https://dun-inscriptions.u-strasbg.fr/sGa7iPPN60QGJ"
             target="_blank"
             rel="noopener noreferrer"
-            className="block bg-primary text-primary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg text-center"
+            className="block bg-secondary text-secondary-foreground font-display font-bold text-sm px-4 py-2 rounded-lg text-center"
           >
             S'inscrire
           </a>

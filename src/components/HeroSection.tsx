@@ -20,27 +20,27 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
 
   return (
     <section className="bg-heroBlue pt-16">
-      <div className="container mx-auto px-6 py-10 md:py-16 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div className="container mx-auto px-6 py-10 md:py-16 grid md:grid-cols-2 gap-8 md:gap-12 md:items-stretch">
         <img
           src={heroPoster.url}
           alt="RoboTech Girls Day — Strasbourg, la tech c'est aussi ton terrain de jeu"
-          className="w-full max-w-lg mx-auto h-auto rounded-xl shadow-2xl"
+          className="w-full h-auto max-h-full object-contain rounded-xl shadow-2xl"
         />
 
-        <div className="max-w-xl rounded-2xl bg-gradient-to-br from-[#7b2ff7] to-[#e84393] p-8 md:p-10 shadow-2xl">
-          <span className="inline-block mb-4 rounded-full bg-white px-4 py-1 font-display text-xs md:text-sm font-extrabold uppercase tracking-widest text-[#7b2ff7]">
+        <div className="flex h-full flex-col justify-center rounded-2xl bg-secondary p-8 md:p-10 shadow-2xl">
+          <span className="mb-4 inline-block w-fit rounded-full bg-white px-4 py-1 font-display text-xs md:text-sm font-extrabold uppercase tracking-widest text-secondary">
             Édition 2027
           </span>
           <p className="font-display text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-white/90 mb-3">
             Ateliers · Découvertes · Rencontres
           </p>
-          <p className="font-display text-lg md:text-2xl font-extrabold text-heroBlue-foreground mb-4">
+          <p className="font-display text-lg md:text-2xl font-extrabold text-white mb-4">
             Strasbourg — 23 mars 2027
           </p>
-          <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-heroBlue-foreground mb-5">
+          <h1 className="font-display text-3xl md:text-5xl font-extrabold leading-tight text-white mb-5">
             Une journée pour oser la tech
           </h1>
-          <p className="text-heroBlue-foreground/85 text-base md:text-lg leading-relaxed mb-8">
+          <p className="text-white/85 text-base md:text-lg leading-relaxed mb-8">
             Le temps d'une journée, collégiennes et lycéennes découvrent les métiers du
             numérique : programmation, robotique, réalité virtuelle, intelligence
             artificielle, et le procès du robot, une représentation théâtrale pour
@@ -51,7 +51,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
             {highlights.map((item) => (
               <li
                 key={item}
-                className="border border-heroBlue-foreground/30 text-heroBlue-foreground text-sm font-medium px-4 py-1.5 rounded-full"
+                className="border border-white/40 text-white text-sm font-medium px-4 py-1.5 rounded-full"
               >
                 {item}
               </li>
@@ -63,7 +63,7 @@ const HeroSection = ({ variant = "poster" }: { variant?: "poster" | "cover" }) =
               href={REGISTER_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-heroBlue-foreground text-heroBlue font-display font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-heroBlue-foreground/90 transition-colors"
+              className="bg-white text-secondary font-display font-bold text-sm px-7 py-3.5 rounded-lg hover:bg-white/90 transition-colors"
             >
               S'inscrire
             </a>
