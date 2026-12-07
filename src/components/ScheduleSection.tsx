@@ -2,7 +2,7 @@ import scheduleBadge from "@/assets/schedule-badge.jpg";
 import { Clock } from "lucide-react";
 
 const schedule = [
-  { time: "8h30 – 9h00", label: "Accueil des participantes à l'ISU", detail: "Remise des badges et du plan du Parc d'Innovation" },
+  { time: "8h30 – 9h00", label: "Accueil des participantes", detail: "Remise des badges et du plan du Parc d'Innovation" },
   { time: "9h00 – 9h30", label: "Plénière", detail: "Présentation des métiers du numérique" },
   { time: "9h50 – 10h50", label: "Atelier n°1", highlight: true },
   { time: "11h10 – 12h10", label: "Atelier n°2", highlight: true },
