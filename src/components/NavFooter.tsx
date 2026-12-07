@@ -3,6 +3,9 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import logoNumeum from "@/assets/logo-numeum.png";
 import logoAgoraCalyce from "@/assets/logo-agora-calyce.png";
+import logoCci from "@/assets/logo-cci-alsace-eurometropole.png.asset.json";
+import logoAcademie from "@/assets/logo-academie-strasbourg.webp.asset.json";
+import logoTps from "@/assets/logo-telecom-physique-strasbourg.png.asset.json";
 import RegistrationInfoButton from "@/components/RegistrationInfoButton";
 
 const navItems = [
@@ -87,6 +90,32 @@ const FooterSection = ({ year = 2027 }: { year?: number }) => {
           </a>
           <a href="https://www.agoracalyce.com/" target="_blank" rel="noopener noreferrer">
             <img src={logoAgoraCalyce} alt="Logo Agora Calycé" className="h-16 object-contain" />
+          </a>
+        </div>
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-6">
+          <a
+            href="https://www.alsace-eurometropole.cci.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="h-20 bg-background rounded-xl px-5 flex items-center justify-center"
+          >
+            <img src={logoCci.url} alt="Logo CCI Alsace Eurométropole" className="max-h-12 w-auto object-contain" />
+          </a>
+          <a
+            href="https://www.ac-strasbourg.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="h-20 bg-background rounded-xl px-5 flex items-center justify-center"
+          >
+            <img src={logoAcademie.url} alt="Logo Académie de Strasbourg" className="max-h-14 w-auto object-contain" />
+          </a>
+          <a
+            href="https://www.telecom-physique.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="h-20 bg-background rounded-xl px-5 flex items-center justify-center"
+          >
+            <img src={logoTps.url} alt="Logo Télécom Physique Strasbourg" className="max-h-14 w-auto object-contain" />
           </a>
         </div>
         <div className="pt-6 border-t border-background/10">
