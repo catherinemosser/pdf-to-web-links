@@ -1,6 +1,5 @@
 import {
   Briefcase,
-  Building2,
   DoorOpen,
   Gift,
   GraduationCap,
@@ -73,16 +72,6 @@ export const companyNetworks: CompanyNetwork[] = [
     linkLabel: "Découvrir Elles bougent",
     icon: UsersRound,
     color: "bg-secondary",
-  },
-  {
-    name: "Fondation FACE",
-    category: "Entreprises & clubs locaux",
-    description:
-      "La fondation pour l'inclusion fédère des entreprises autour de clubs de terrain : mécénat de compétences, mobilisation de salariés et actions éducatives près de chez vous.",
-    url: "https://www.fondationface.org/",
-    linkLabel: "Découvrir la Fondation FACE",
-    icon: Building2,
-    color: "bg-primary",
   },
   {
     name: "Institut de l'Entreprise",
