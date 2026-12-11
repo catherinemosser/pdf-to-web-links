@@ -1,5 +1,4 @@
 import {
-  Briefcase,
   DoorOpen,
   Gift,
   GraduationCap,
@@ -72,16 +71,6 @@ export const companyNetworks: CompanyNetwork[] = [
     linkLabel: "Découvrir Elles bougent",
     icon: UsersRound,
     color: "bg-secondary",
-  },
-  {
-    name: "Institut de l'Entreprise",
-    category: "Découverte des métiers",
-    description:
-      "L'association conduit des programmes de découverte du monde économique et de mixité des métiers, menés avec des entreprises qui reçoivent des classes.",
-    url: "https://www.institut-entreprise.fr/",
-    linkLabel: "Découvrir l'Institut de l'Entreprise",
-    icon: Briefcase,
-    color: "bg-accent",
   },
   {
     name: "Fondation CGénial",

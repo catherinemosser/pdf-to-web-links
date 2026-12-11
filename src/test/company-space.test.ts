@@ -12,7 +12,7 @@ describe("company space", () => {
     ]);
   });
   it("links every network to its official https site", () => {
-    expect(companyNetworks).toHaveLength(3);
+    expect(companyNetworks).toHaveLength(2);
     for (const network of companyNetworks) {
       expect(network.url.startsWith("https://")).toBe(true);
       expect(network.linkLabel.length).toBeGreaterThan(0);
