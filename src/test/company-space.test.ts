@@ -12,7 +12,7 @@ describe("company space", () => {
     ]);
   });
   it("links every network to its official https site", () => {
-    expect(companyNetworks).toHaveLength(2);
+    expect(companyNetworks).toHaveLength(3);
     for (const network of companyNetworks) {
       expect(network.url.startsWith("https://")).toBe(true);
       expect(network.linkLabel.length).toBeGreaterThan(0);
@@ -21,5 +21,9 @@ describe("company space", () => {
   it("keeps the Elles bougent official site as a network", () => {
     const ellesBougent = companyNetworks.find((network) => network.name === "Elles bougent");
     expect(ellesBougent?.url).toBe("https://www.ellesbougent.com/");
+  });
+  it("shows TechPourToutes first in the network list", () => {
+    expect(companyNetworks[0].name).toBe("TechPourToutes");
+    expect(companyNetworks[0].url).toBe("https://www.techpourtoutes.io/");
   });
 });

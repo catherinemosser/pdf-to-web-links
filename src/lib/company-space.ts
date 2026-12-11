@@ -4,6 +4,7 @@ import {
   GraduationCap,
   HeartHandshake,
   Presentation,
+  Rocket,
   UsersRound,
   type LucideIcon,
 } from "lucide-react";
@@ -62,6 +63,16 @@ export const companyEngagements: CompanyEngagement[] = [
 ];
 
 export const companyNetworks: CompanyNetwork[] = [
+  {
+    name: "TechPourToutes",
+    category: "Programme national",
+    description:
+      "Programme gratuit porté par la Fondation Inria et des entreprises du numérique : il accompagne les jeunes femmes de 15 à 25 ans vers les métiers techniques du numérique, de la découverte jusqu'au premier emploi.",
+    url: "https://www.techpourtoutes.io/",
+    linkLabel: "Découvrir TechPourToutes",
+    icon: Rocket,
+    color: "bg-primary",
+  },
   {
     name: "Elles bougent",
     category: "Réseau d'entreprises partenaires",
