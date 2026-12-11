@@ -18,7 +18,7 @@ const navItems = [
   { label: "Contact", href: "#contact" },
 ];
 
-const Navbar = ({ archive = false }: { archive?: boolean }) => {
+const Navbar = ({ archive = false, teacherSpace = false }: { archive?: boolean; teacherSpace?: boolean }) => {
   const [open, setOpen] = useState(false);
 
   return (
@@ -29,28 +29,34 @@ const Navbar = ({ archive = false }: { archive?: boolean }) => {
           <span className="text-heroPink">GIRLS</span>{" "}
           <span className="text-background">{archive ? "2026" : "2027"}</span>
         </span>
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden lg:flex items-center gap-4">
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} className="text-background/85 hover:text-heroCyan transition-colors text-sm font-medium">
+            <a key={item.href} href={teacherSpace ? `/${item.href}` : item.href} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium">
               {item.label}
             </a>
           ))}
-          <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-sm font-medium">
+          <Link to="/espace-enseignant" className={`${teacherSpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap`}>
+            Espace enseignant
+          </Link>
+          <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <RegistrationInfoButton className="h-auto bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90" />
         </div>
-        <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
+        <button className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
           {open ? <X className="w-6 h-6 text-background" /> : <Menu className="w-6 h-6 text-background" />}
         </button>
       </div>
       {open && (
-        <div className="md:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
+        <div className="lg:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
+            <a key={item.href} href={teacherSpace ? `/${item.href}` : item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
               {item.label}
             </a>
           ))}
+          <Link to="/espace-enseignant" onClick={() => setOpen(false)} className={`block ${teacherSpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan text-sm font-medium`}>
+            Espace enseignant
+          </Link>
           <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
