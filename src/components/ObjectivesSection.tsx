@@ -47,7 +47,7 @@ const ObjectivesSection = () => {
         </div>
 
         <p className="text-secondary-foreground/80 text-center max-w-3xl mx-auto mt-10 text-sm">
-          Cet événement est une occasion unique pour vos élèves de manipuler des robots, coder et comprendre
+          Espace enseignant : cet événement est une occasion unique pour vos élèves de manipuler des robots, coder et comprendre
           les enjeux du numérique, tout en rencontrant des modèles inspirants.
         </p>
       </div>
