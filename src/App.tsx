@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import Edition2026 from "./pages/Edition2026.tsx";
 import TeacherSpace from "./pages/TeacherSpace.tsx";
+import CompanySpace from "./pages/CompanySpace.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -20,6 +21,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/edition-2026" element={<Edition2026 />} />
           <Route path="/espace-enseignant" element={<TeacherSpace />} />
+          <Route path="/espace-entreprise" element={<CompanySpace />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

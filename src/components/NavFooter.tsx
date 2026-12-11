@@ -18,7 +18,16 @@ const navItems = [
   { label: "Contact", href: "#contact" },
 ];
 
-const Navbar = ({ archive = false, teacherSpace = false }: { archive?: boolean; teacherSpace?: boolean }) => {
+const Navbar = ({
+  archive = false,
+  teacherSpace = false,
+  companySpace = false,
+}: {
+  archive?: boolean;
+  teacherSpace?: boolean;
+  companySpace?: boolean;
+}) => {
+  const onSubPage = teacherSpace || companySpace;
   const [open, setOpen] = useState(false);
 
   return (
@@ -31,12 +40,15 @@ const Navbar = ({ archive = false, teacherSpace = false }: { archive?: boolean; 
         </span>
         <div className="hidden lg:flex items-center gap-4">
           {navItems.map((item) => (
-            <a key={item.href} href={teacherSpace ? `/${item.href}` : item.href} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium">
+            <a key={item.href} href={onSubPage ? `/${item.href}` : item.href} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium">
               {item.label}
             </a>
           ))}
           <Link to="/espace-enseignant" className={`${teacherSpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap`}>
             Espace enseignant
+          </Link>
+          <Link to="/espace-entreprise" className={`${companySpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap`}>
+            Espace entreprise
           </Link>
           <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap">
             {archive ? "Édition 2027" : "Édition précédente"}
@@ -50,12 +62,15 @@ const Navbar = ({ archive = false, teacherSpace = false }: { archive?: boolean; 
       {open && (
         <div className="lg:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
           {navItems.map((item) => (
-            <a key={item.href} href={teacherSpace ? `/${item.href}` : item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
+            <a key={item.href} href={onSubPage ? `/${item.href}` : item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
               {item.label}
             </a>
           ))}
           <Link to="/espace-enseignant" onClick={() => setOpen(false)} className={`block ${teacherSpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan text-sm font-medium`}>
             Espace enseignant
+          </Link>
+          <Link to="/espace-entreprise" onClick={() => setOpen(false)} className={`block ${companySpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan text-sm font-medium`}>
+            Espace entreprise
           </Link>
           <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
