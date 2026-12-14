@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { FooterSection, Navbar } from "@/components/NavFooter";
 import { companyEngagements, companyNetworks } from "@/lib/company-space";
+import DemandeInformationRobotech from "@/components/DemandeInformationRobotech";
 
 const CompanySpace = () => {
   useEffect(() => {
@@ -115,23 +116,9 @@ const CompanySpace = () => {
           </div>
         </section>
 
-        <section className="py-16 md:py-24">
+        <section id="demande-information" className="scroll-mt-24 py-16 md:py-24">
           <div className="container mx-auto px-6">
-            <div className="mx-auto max-w-4xl rounded-3xl bg-heroBlue px-8 py-12 text-center md:px-12">
-              <h2 className="font-display text-2xl font-bold text-background md:text-3xl">
-                Envie d’associer votre entreprise ?
-              </h2>
-              <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-background/80">
-                Écrivez à Alsace Digitale, co-organisateur de l’événement, pour préciser vos disponibilités et le format qui vous convient.
-              </p>
-              <a
-                href="/#contact"
-                className="mt-8 inline-flex items-center gap-2 rounded-lg bg-secondary px-6 py-3 font-display text-sm font-bold text-secondary-foreground transition-opacity hover:opacity-90"
-              >
-                Contacter Alsace Digitale
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
+            <DemandeInformationRobotech />
           </div>
         </section>
       </main>
