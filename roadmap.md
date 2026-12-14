@@ -9,4 +9,4 @@
 - [x] Intégrer le formulaire fourni dans l’espace entreprise avec enregistrement sécurisé.
 - [x] Vérifier un envoi réel, la notification et l’affichage sur ordinateur et téléphone.
 - [ ] Exporter automatiquement chaque nouvelle demande dans le dossier Google Drive fourni (bloqué : accès au dossier non accordé).
-- [ ] Publier la page entreprise une fois les intégrations terminées.
+- [x] Demander la publication de la page entreprise avec le formulaire vérifié.
