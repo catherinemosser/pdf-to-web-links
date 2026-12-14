@@ -79,6 +79,12 @@ const CompanySpace = () => {
           </div>
         </section>
 
+        <section id="demande-information" className="scroll-mt-24 py-16 md:py-24">
+          <div className="container mx-auto px-6">
+            <DemandeInformationRobotech />
+          </div>
+        </section>
+
         <section className="bg-muted py-16 md:py-24" aria-labelledby="networks-title">
           <div className="container mx-auto px-6">
             <div className="mx-auto mb-10 max-w-3xl text-center">
@@ -124,11 +130,6 @@ const CompanySpace = () => {
           </div>
         </section>
 
-        <section id="demande-information" className="scroll-mt-24 py-16 md:py-24">
-          <div className="container mx-auto px-6">
-            <DemandeInformationRobotech />
-          </div>
-        </section>
       </main>
       <FooterSection />
     </div>
