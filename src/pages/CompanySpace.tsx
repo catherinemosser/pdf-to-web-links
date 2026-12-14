@@ -68,6 +68,14 @@ const CompanySpace = () => {
                 </article>
               ))}
             </div>
+            <aside className="mx-auto mt-10 max-w-6xl rounded-2xl border border-primary/20 bg-primary/5 p-6 md:p-8" aria-labelledby="mecenat-title">
+              <h3 id="mecenat-title" className="font-display text-xl font-bold text-foreground">
+                Mécénat de compétences
+              </h3>
+              <p className="mt-3 leading-relaxed text-muted-foreground">
+                Le temps passé par vos collaborateurs est éligible, sur demande, au mécénat de compétences. Il peut donner lieu à un reçu fiscal permettant une réduction d’impôt de 60 %, sous réserve des conditions fiscales applicables.
+              </p>
+            </aside>
           </div>
         </section>
 
