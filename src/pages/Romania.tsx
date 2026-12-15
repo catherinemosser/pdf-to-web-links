@@ -9,6 +9,7 @@ import {
   MapPin,
   UsersRound,
 } from "lucide-react";
+import posterAsset from "@/assets/robotech-girls-transylvania.webp.asset.json";
 import { FooterSection, Navbar } from "@/components/NavFooter";
 
 const ARTICLE_URL =
@@ -58,7 +59,8 @@ const Romania = () => {
       <Navbar romania />
       <main>
         <section className="bg-heroBlue pb-16 pt-28 md:pb-24 md:pt-36">
-          <div className="container mx-auto px-6">
+          <div className="container mx-auto grid items-center gap-10 px-6 md:grid-cols-[3fr_2fr]">
+            <div>
             <Link
               to="/"
               className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80 transition-colors hover:text-heroCyan"
@@ -75,6 +77,12 @@ const Romania = () => {
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-background/80 md:text-lg">
               Le modèle du Robotech Girls Day a traversé l’Europe : au printemps 2026, 124 élèves de Transylvanie ont exploré la robotique, l’intelligence artificielle et la cybersécurité à Cluj-Napoca, dans le cadre du premier programme de ce type dédié aux jeunes filles dans la région Nord-Ouest de la Roumanie.
             </p>
+            </div>
+            <img
+              src={posterAsset.url}
+              alt="Affiche Robotech Girls in Transylvania — You belong in tech"
+              className="mx-auto w-full max-w-md rounded-xl shadow-2xl"
+            />
           </div>
         </section>
 
