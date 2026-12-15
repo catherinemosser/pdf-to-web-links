@@ -22,12 +22,14 @@ const Navbar = ({
   archive = false,
   teacherSpace = false,
   companySpace = false,
+  romania = false,
 }: {
   archive?: boolean;
   teacherSpace?: boolean;
   companySpace?: boolean;
+  romania?: boolean;
 }) => {
-  const onSubPage = teacherSpace || companySpace;
+  const onSubPage = teacherSpace || companySpace || romania;
   const [open, setOpen] = useState(false);
 
   return (
@@ -38,7 +40,7 @@ const Navbar = ({
           <span className="text-heroPink">GIRLS</span>{" "}
           <span className="text-background">{archive ? "2026" : "2027"}</span>
         </span>
-        <div className="hidden lg:flex items-center gap-4">
+        <div className="hidden xl:flex items-center gap-4">
           {navItems.map((item) => (
             <a key={item.href} href={onSubPage ? `/${item.href}` : item.href} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium">
               {item.label}
@@ -50,17 +52,20 @@ const Navbar = ({
           <Link to="/espace-entreprise" className={`${companySpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap`}>
             Espace entreprise
           </Link>
+          <Link to="/en-roumanie" className={`${romania ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap`}>
+            En Roumanie
+          </Link>
           <Link to={archive ? "/" : "/edition-2026"} className="text-background/85 hover:text-heroCyan transition-colors text-xs xl:text-sm font-medium whitespace-nowrap">
             {archive ? "Édition 2027" : "Édition précédente"}
           </Link>
           <RegistrationInfoButton className="h-auto bg-secondary text-secondary-foreground font-display font-bold text-xs px-4 py-2 rounded-lg hover:bg-secondary/90" />
         </div>
-        <button className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
+        <button className="xl:hidden" onClick={() => setOpen(!open)} aria-label="Ouvrir le menu">
           {open ? <X className="w-6 h-6 text-background" /> : <Menu className="w-6 h-6 text-background" />}
         </button>
       </div>
       {open && (
-        <div className="lg:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
+        <div className="xl:hidden border-t border-white/10 bg-foreground px-6 py-4 space-y-3">
           {navItems.map((item) => (
             <a key={item.href} href={onSubPage ? `/${item.href}` : item.href} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
               {item.label}
@@ -71,6 +76,9 @@ const Navbar = ({
           </Link>
           <Link to="/espace-entreprise" onClick={() => setOpen(false)} className={`block ${companySpace ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan text-sm font-medium`}>
             Espace entreprise
+          </Link>
+          <Link to="/en-roumanie" onClick={() => setOpen(false)} className={`block ${romania ? "text-heroCyan" : "text-background/85"} hover:text-heroCyan text-sm font-medium`}>
+            En Roumanie
           </Link>
           <Link to={archive ? "/" : "/edition-2026"} onClick={() => setOpen(false)} className="block text-background/85 hover:text-heroCyan text-sm font-medium">
             {archive ? "Édition 2027" : "Édition précédente"}
